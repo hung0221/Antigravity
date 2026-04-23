@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩色俄羅斯方塊</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>TETRIS</h1>
+        </div>
+        <div class="game-main">
+            <div class="canvas-container">
+                <canvas id="game-board" width="300" height="600"></canvas>
+            </div>
+            <div class="sidebar">
+                <div class="info-box">
+                    <h2>下一個</h2>
+                    <canvas id="next-piece" width="120" height="120"></canvas>
+                </div>
+                <div class="info-box">
+                    <h2>分數</h2>
+                    <p id="score">0</p>
+                </div>
+                <div class="info-box">
+                    <h2>等級</h2>
+                    <p id="level">1</p>
+                </div>
+                <div class="controls">
+                    <button id="start-btn">開始遊戲</button>
+                    <button id="pause-btn" disabled>暫停</button>
+                </div>
+                <div class="instructions">
+                    <h3>操作說明</h3>
+                    <p><span>↑</span> 旋轉</p>
+                    <p><span>←</span> <span>→</span> 左右移動</p>
+                    <p><span>↓</span> 加速下落</p>
+                    <p><span>空白鍵</span> 直接落下</p>
+                </div>
+            </div>
+        </div>
+        <div id="game-over-screen" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>遊戲結束</h2>
+                <p>最終分數: <span id="final-score">0</span></p>
+                <button id="restart-btn">重新開始</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
